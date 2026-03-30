@@ -22,6 +22,10 @@ Youtube: https://youtu.be/_a7sfo5yxoI
    - Select the deep-research prompt template from MCP
    - Begin your research by providing a research question
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/reading-plus-ai-mcp-server-deep-research).
+
 ## Features
 
 The Deep Research MCP Server offers a complete research workflow:
